@@ -151,13 +151,14 @@ The project can also be deployed using GitHub Pages.
 
 ## 🌐 Live Demo
 
-The project can be hosted through GitHub Pages once the repository is published.
+- [🌐 GitHub Pages](https://starvixhub.github.io/ASTRAEON-The-Living-Celestial-Atlas/)
+- [🎨 CodePen](https://codepen.io/editor/sinarezaei/pen/01a25776-c781-7f98-b8aa-844e0469c7df)
 
 ## 📄 License
 
 This project is intended to be distributed under the MIT License.
 
-See the `LICENSE` file for details.
+See [`LICENSE`](https://starvixhub.github.io/ASTRAEON-The-Living-Celestial-Atlas/blob/main/LICENSE) for details.
 
 ---
 
